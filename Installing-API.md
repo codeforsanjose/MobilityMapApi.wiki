@@ -1,6 +1,6 @@
 https://github.com/openplans/shareabouts-api/blob/master/doc/README.md
 
-### LINUX
+# LINUX
 
 sudo apt-get install postgis
 
@@ -29,7 +29,7 @@ sudo easy_install pip
 
 sudo pip install virtualenv
 
-## virtualenv
+### virtualenv
 virtualenv env
 
 source env/bin/activate
